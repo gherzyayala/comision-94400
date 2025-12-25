@@ -1,0 +1,15 @@
+[
+  {
+    "id": "57ec79f8-ee68-4485-b0c9-058955aab549",
+    "products": [
+      {
+        "product": "10",
+        "quantity": 100
+      },
+      {
+        "product": "5",
+        "quantity": 50
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "63e2017f-f3a9-4bb9-9255-d7f8126145af",
+    "title": "samsung 500",
+    "price": 80,
+    "stock": 75,
+    "thumbnails": []
+  },
+  {
+    "id": "3b41dda2-e03e-4b34-b7b7-8366003fb421",
+    "title": "Samsung 89",
+    "code": 200,
+    "thumbnails": [],
+    "price": 80,
+    "stock": 75
+  },
+  {
+    "id": "d16e810f-aebd-40ec-8f87-c7b4a69ce5f7",
+    "title": "samsung 1000",
+    "code": 200,
+    "thumbnails": []
+  }
+]
